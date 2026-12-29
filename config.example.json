@@ -1,0 +1,50 @@
+{
+  "PROTOCOL": 649,
+  "GAME_VERSION": "1.20.60",
+  "RUN_HOURS": 3.0,
+  "PASSWORD": "ChangeMe123",
+  "NICK_PREFIXES": [
+    "Player",
+    "Alex",
+    "Steve",
+    "Craft",
+    "Miner",
+    "Cube"
+  ],
+  "NICK_SUFFIX_LEN": 4,
+  "BOT_POOL_SIZE": 1000,
+  "MTU": 1400,
+  "CHUNK_RADIUS": 4,
+  "DEVICE_OS": 1,
+  "CONNECT_TIMEOUT": 18,
+  "RECONNECT_DELAY": [
+    5.0,
+    12.0
+  ],
+  "STAGGER_START": [
+    0.2,
+    0.6
+  ],
+  "SCREENSHOTS_DIR": "screenshots",
+  "FORM_SUBMIT_DELAY": [
+    1.0,
+    1.5
+  ],
+  "SPAWN_DELAY": 0.6,
+  "STATS_SYNC_INTERVAL": [
+    240.0,
+    420.0
+  ],
+  "FOLLOW_TARGET": "",
+  "MAX_CONNECT_FAILS": 5,
+  "FOLLOW_DIST": 1.6,
+  "STOP_DIST": 0.5,
+  "CROWD_SPREAD": 1.2,
+  "CMD_PREFIX": "!",
+  "FOLLOW_SPEED": 4.3,
+  "SPRINT_SPEED": 5.6,
+  "HAPP_SUB_URL": "",
+  "HAPP_USE_PROXY": false,
+  "HAPP_SEND_HWID": true,
+  "HAPP_HWID": ""
+}
